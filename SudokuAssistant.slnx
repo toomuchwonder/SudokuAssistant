@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="sudokuassistant.client/sudokuassistant.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SudokuAssistant.Server/SudokuAssistant.Server.csproj" />
+  <Project Path="SudokuAssistant.Logic/SudokuAssistant.Logic.csproj" />
+  <Project Path="SudokuAssistant.Data.Tests/SudokuAssistant.Data.Tests.csproj" Id="bb67e57c-a7a8-492b-a043-a6e149df1be2" />
+  <Project Path="SudokuAssistant.Data/SudokuAssistant.Data.csproj" Id="5d1a2817-0e51-4e12-a2e0-0b530769e99d" />
+  <Project Path="SudokuAssistant.Logic.Tests/SudokuAssistant.Logic.Tests.csproj" />
+</Solution>
